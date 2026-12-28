@@ -1,0 +1,91 @@
+{
+  "rentals": ["Single room", "House", "Apartment"],
+  "services": [
+    "Electrician",
+    "Plumber",
+    "Carpenter",
+    "Painter",
+    "Mechanic",
+    "AC repair",
+    "Washing machine repair",
+    "Cleaning services",
+    "Internet technician",
+    "RO water purifier technician",
+    "Other local worker"
+  ],
+  "facilities": [
+    "Hospital",
+    "Clinic",
+    "Medical store",
+    "Grocery shop",
+    "Supermarket",
+    "School",
+    "College",
+    "Bus stop",
+    "Railway station",
+    "ATM",
+    "Bank",
+    "Restaurant",
+    "Hotel",
+    "Park",
+    "Petrol station",
+    "Government office",
+    "Public toilet",
+    "Drinking water"
+  ],
+  "complaints": [
+    "Damaged roads",
+    "Potholes",
+    "Broken streetlights",
+    "Water leakage",
+    "Water supply problems",
+    "Blocked drainage",
+    "Garbage accumulation",
+    "Improper waste management",
+    "Electricity problems",
+    "Damaged public facilities",
+    "Other local problems"
+  ],
+  "announcements": [
+    "Electricity shutdown",
+    "Water supply",
+    "Road repair",
+    "Garbage collection",
+    "Community meeting",
+    "Local event",
+    "Emergency",
+    "Public awareness"
+  ],
+  "emergency": [
+    "Police",
+    "Ambulance",
+    "Fire department",
+    "Hospital",
+    "Emergency medical services",
+    "Electricity",
+    "Water supply"
+  ],
+  "statuses": [
+    "Submitted",
+    "Pending",
+    "Under Review",
+    "In Progress",
+    "Resolved",
+    "Rejected"
+  ],
+  "priorities": ["Normal", "High", "Urgent"],
+  "roles": [
+    "Resident",
+    "Service Provider",
+    "Property Owner",
+    "Area Admin",
+    "Super Admin"
+  ],
+  "suggestions": [
+    "Public space",
+    "Mobility",
+    "Environment",
+    "Community life",
+    "Other"
+  ]
+}
